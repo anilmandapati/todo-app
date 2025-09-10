@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/todo-app/static/css/main.df95f3ac.css",
+    "main.js": "/todo-app/static/js/main.68810e5f.js",
+    "index.html": "/todo-app/index.html",
+    "main.df95f3ac.css.map": "/todo-app/static/css/main.df95f3ac.css.map",
+    "main.68810e5f.js.map": "/todo-app/static/js/main.68810e5f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.df95f3ac.css",
+    "static/js/main.68810e5f.js"
+  ]
+}
